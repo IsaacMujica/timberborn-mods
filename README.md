@@ -34,7 +34,7 @@ Adds search and filters for goods, buildings and workers, plus three tabs: where
 
 Hide what you don't use, pin favorites, drag buildings into your own order, and search from a quick bar. Your layout is kept for all saves.
 
-![The quick bar with search and recent tools, kept open above the toolbar](pictures/better-toolbar.gif)
+![The quick bar: favorites, search and recent tools above the toolbar](pictures/better-toolbar.gif)
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-toolbar) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701)
 
