@@ -16,7 +16,7 @@ Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.
 
 Does the slow steps of the load in a faster way, so you get the same settlement sooner. Saves are also written in the background. Every fix has its own switch, and the mod stores nothing in your save.
 
-On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 and 160 s with 0.14.0 (one run each, same PC). Small saves gain less.
+On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 (one start) and about 145 s with 0.17.8 (two starts, same PC). Peak memory while loading fell from about 23 GB with 0.14.0 to about 17 GB. That city is far bigger than most, and small saves gain less.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-load-speed) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381)
 
