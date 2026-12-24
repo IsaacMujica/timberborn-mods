@@ -1,0 +1,65 @@
+# Metapoic94's Timberborn mods
+
+Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.1.2.9 and later. This page lists them all. Each mod has its own repository with its code, and players can install every one from the Steam Workshop, one by one or as [the whole collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3859524810).
+
+| Mod | What it does | Needs |
+|---|---|---|
+| [Load Speed](#load-speed) | Big saves load faster | Harmony, Mod Settings |
+| [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony |
+| [Better Toolbar](#better-toolbar) | Search, hide, reorder and pin buildings | Harmony |
+| [Attached Storage](#attached-storage) | Storage that serves only the building it touches | Harmony |
+| [Decor and Leisure](#decor-and-leisure) | 71 decoration, plant and leisure buildings | Nothing |
+
+## Performance
+
+### Load Speed
+
+Does the slow steps of the load in a faster way, so you get the same settlement sooner. Saves are also written in the background. Every fix has its own switch, and the mod stores nothing in your save.
+
+On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 and 160 s with 0.14.0 (one run each, same PC). Small saves gain less.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-load-speed) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381)
+
+## Interface
+
+### Settlement Stats
+
+Adds search and filters for goods, buildings and workers, plus three tabs: where each good is made and used, the state of every power network, and all your automation in one list. Each part can be switched off.
+
+![The Good flow tab, listing the buildings that hold, use and make each good](pictures/settlement-stats.jpg)
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-settlement-stats) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445)
+
+### Better Toolbar
+
+Hide what you don't use, pin favorites, drag buildings into your own order, and search from a quick bar. Your layout is kept for all saves.
+
+![The quick bar with search and recent tools, kept open above the toolbar](pictures/better-toolbar.gif)
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-toolbar) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701)
+
+## Buildings
+
+### Attached Storage
+
+Tanks, crates, racks and cisterns that sit beside, under or on top of a workshop and stock only that workshop. Storage can also hold what the building makes, so it keeps working when its own room is full. Safe to remove from a save.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034)
+
+### Decor and Leisure
+
+Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with a Folktails and an Iron Teeth model. They use the needs the game already has. Safe to remove from a save.
+
+![Dams and garden deck in the Folktails and Iron Teeth styles](pictures/decor-and-leisure.jpg)
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030)
+
+## Found a problem?
+
+Post in the Discussions tab of that mod's Workshop page and attach your full log. Each mod's page here explains how to find it.
+
+## About
+
+- Made with the help of AI: AI tools were used to write, test and document these mods.
+- These are fan-made mods. They are not made or endorsed by Mechanistry.
+- The repositories contain no game files. To build a mod you need your own copy of Timberborn.
