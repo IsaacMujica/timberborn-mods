@@ -5,7 +5,7 @@ Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.
 | Mod | What it does | Needs |
 |---|---|---|
 | [Load Speed](#load-speed) | Big saves load faster | Harmony, Mod Settings |
-| [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony |
+| [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) |
 | [Better Toolbar](#better-toolbar) | Search, hide, reorder and pin buildings | Harmony |
 | [Attached Storage](#attached-storage) | Storage that serves only the building it touches | Harmony |
 | [Decor and Leisure](#decor-and-leisure) | 71 decoration, plant and leisure buildings | Nothing |
