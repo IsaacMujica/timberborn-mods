@@ -1,12 +1,13 @@
 # Metapoic94's Timberborn mods
 
-Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.1.2.9 and later. This page lists them all. Each mod has its own repository with its code, and players can install every one from the Steam Workshop, one by one or as [the whole collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3859524810).
+Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.1.2.9 and later. This page lists them all. Most mods have their own repository with their code, and players can install every one from the Steam Workshop, one by one or as [the whole collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3859524810).
 
 | Mod | What it does | Needs |
 |---|---|---|
 | [Load Speed](#load-speed) | Big saves load faster | Harmony, Mod Settings |
 | [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) |
 | [Better Toolbar](#better-toolbar) | Search, hide, reorder and pin buildings | Harmony |
+| [Better Maps](#better-maps) | A live map in the corner, with a toolbar of maps | Nothing |
 | [Attached Storage](#attached-storage) | Storage that serves only the building it touches | Harmony |
 | [Decor and Leisure](#decor-and-leisure) | 71 decoration, plant and leisure buildings | Nothing |
 
@@ -37,6 +38,12 @@ Hide what you don't use, pin favorites, drag buildings into your own order, and 
 ![The quick bar: favorites, search and recent tools above the toolbar](pictures/better-toolbar.gif)
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-toolbar) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701)
+
+### Better Maps
+
+One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Other mods can add their own live maps to it.
+
+[How to use it, and how to add your own map](better-maps.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641)
 
 ## Buildings
 
