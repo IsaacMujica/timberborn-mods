@@ -22,6 +22,8 @@ The button at the map's outer corner opens a toolbar with every map. Press it ag
 
 Other mods can add more maps to the same toolbar.
 
+If you have [eMka's Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=3374011054), Better Maps takes it as its default map: **Town** then shows Minimap's picture, in the same corner.
+
 ### Move around
 
 - Click or drag on the small map to move the camera there.
@@ -47,7 +49,7 @@ The gear in the map's title opens them:
 
 - **Size**: S, M or L.
 - **Corner**: left or right.
-- **Minimap**: shows or hides eMka's Minimap, if you have that mod. Better Maps takes its corner and shows its picture.
+- **Minimap**: shows or hides the separate map of [eMka's Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=3374011054), if you have that mod. It is hidden at first, because Better Maps already shows its picture.
 
 ### If a map stops working
 
