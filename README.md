@@ -61,6 +61,14 @@ Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030)
 
+## Coming next
+
+### Better Districts
+
+Helpers for starting a new district: the middle of the road between two District Centers, where a crossing fits, a checklist for the new district and a crew for it. Still being tested, so you can't install it yet.
+
+[How to use it](better-districts.md)
+
 ## Found a problem?
 
 Post in the Discussions tab of that mod's Workshop page and attach your full log. Each mod's page here explains how to find it.
