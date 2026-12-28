@@ -69,6 +69,12 @@ Helpers for starting a new district: the middle of the road between two District
 
 [How to use it](better-districts.md)
 
+### Package Liquid
+
+For modders: add a new flowing liquid, such as tar, with one small file. It comes with a guide and two sample mods. Still being tested, so it isn't on the Workshop yet.
+
+[Code, guide and samples](https://github.com/IsaacMujica/timberborn-package-liquid)
+
 ## Found a problem?
 
 Post in the Discussions tab of that mod's Workshop page and attach your full log. Each mod's page here explains how to find it.
