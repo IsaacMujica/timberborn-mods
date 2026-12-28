@@ -10,6 +10,12 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 ## Public
 
+### Packages
+
+| Mod | Category | What it does | Needs | Status |
+|---|---|---|---|---|
+| [Package Animation](#package-animation) | For modders | Moving parts for buildings, from a blueprint file | Nothing | Public |
+
 ### Better mods
 
 | Mod | Category | What it does | Needs | Status |
@@ -39,7 +45,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Mod | Category | What it is for |
 |---|---|---|
 | Package Beaver | For modders | A shared way for mods to change beavers |
-| Package Animation | For modders | Moving parts for buildings, from a blueprint file |
 
 ### Better mods coming next
 
@@ -82,6 +87,14 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Tar Works | Liquids | Tar as a new liquid, and what you can make from it |
 
 ## More about the public mods
+
+### Packages: for modders
+
+#### Package Animation
+
+Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a normal blueprint file. On its own it changes nothing in the game, so get it when another mod asks for it.
+
+[Code, guide and sample](https://github.com/IsaacMujica/timberborn-package-animation) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032)
 
 ### Better mods: interface
 
