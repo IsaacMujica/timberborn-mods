@@ -14,6 +14,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 | Mod | Category | What it does | Needs | Status |
 |---|---|---|---|---|
+| [Package Beaver](#package-beaver) | For modders | A family book for your beavers, and a shared way for mods to change them | Harmony | Public |
 | [Package Animation](#package-animation) | For modders | Moving parts for buildings, from a blueprint file | Nothing | Public |
 
 ### Better mods
@@ -39,12 +40,6 @@ Each list starts with the packages for modders, then the Better mods, then the o
 ## Coming next
 
 These are being tested. They aren't on the Steam Workshop yet, and details can still change.
-
-### Packages coming next
-
-| Mod | Category | What it is for |
-|---|---|---|
-| Package Beaver | For modders | A shared way for mods to change beavers |
 
 ### Better mods coming next
 
@@ -89,6 +84,12 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 ## More about the public mods
 
 ### Packages: for modders
+
+#### Package Beaver
+
+The panel of a beaver shows where it came from and its family. For mods, it is one shared way to change beavers, so several of them can work on the same beaver.
+
+[Code, guide and samples](https://github.com/IsaacMujica/timberborn-package-beaver) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342)
 
 #### Package Animation
 
