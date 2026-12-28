@@ -5,11 +5,14 @@ Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.
 | Mod | What it does | Needs |
 |---|---|---|
 | [Speed Load](#speed-load) | Big saves load faster | Harmony, Mod Settings |
-| [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) |
+| [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) |
+| [Better Statistics](#better-statistics) | Every tab, search, filters and sorting in Manage settlement | Harmony |
 | [Better Toolbar](#better-toolbar) | Search, hide, reorder and pin buildings | Harmony |
 | [Better Maps](#better-maps) | A live map in the corner, with a toolbar of maps | Nothing |
 | [Attached Storage](#attached-storage) | Storage that serves only the building it touches | Harmony |
 | [Decor and Leisure](#decor-and-leisure) | 71 decoration, plant and leisure buildings | Nothing |
+| [Houses and Decorations](#houses-and-decorations) | Decorations for walls and windows, and new houses | Harmony |
+| [New Stairs](#new-stairs) | Nine stairs that stack | Nothing |
 
 ## Performance
 
@@ -30,6 +33,12 @@ Adds search and filters for goods, buildings and workers, plus three tabs: where
 ![The Good flow tab, listing the buildings that hold, use and make each good](pictures/settlement-stats.jpg)
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-settlement-stats) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445)
+
+### Better Statistics
+
+Puts every tab of the Manage settlement window in sight, with search, filters and sorting in one place and your own colors. Other mods can add to every part of the window.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-statistics) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334)
 
 ### Better Toolbar
 
@@ -60,6 +69,18 @@ Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with
 ![Dams and garden deck in the Folktails and Iron Teeth styles](pictures/decor-and-leisure.jpg)
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030)
+
+### Houses and Decorations
+
+48 decorations for walls, windows and doors, and four new houses, for each faction in its own style. Pick a design from pictures while you place it, and change it later for free. Safe to remove from a save.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175)
+
+### New Stairs
+
+Nine stairs where every piece ends where the next one starts, so you need no platforms in between. Each has its own Folktails and Iron Teeth model.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-new-stairs) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113)
 
 ## Coming next
 
