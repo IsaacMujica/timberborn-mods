@@ -4,7 +4,7 @@ Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.
 
 | Mod | What it does | Needs |
 |---|---|---|
-| [Load Speed](#load-speed) | Big saves load faster | Harmony, Mod Settings |
+| [Speed Load](#speed-load) | Big saves load faster | Harmony, Mod Settings |
 | [Settlement Stats](#settlement-stats) | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) |
 | [Better Toolbar](#better-toolbar) | Search, hide, reorder and pin buildings | Harmony |
 | [Better Maps](#better-maps) | A live map in the corner, with a toolbar of maps | Nothing |
@@ -13,9 +13,9 @@ Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.
 
 ## Performance
 
-### Load Speed
+### Speed Load
 
-Does the slow steps of the load in a faster way, so you get the same settlement sooner. Saves are also written in the background. Every fix has its own switch, and the mod stores nothing in your save.
+Formerly Load Speed. Does the slow steps of the load in a faster way, so you get the same settlement sooner. Saves are also written in the background. Every fix has its own switch, and the mod stores nothing in your save.
 
 On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 (one start) and about 145 s with 0.17.8 (two starts, same PC). Peak memory while loading fell from about 23 GB with 0.14.0 to about 17 GB. That city is far bigger than most, and small saves gain less.
 
