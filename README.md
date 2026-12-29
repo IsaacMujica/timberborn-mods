@@ -38,9 +38,9 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
 | [Settlement Stats](#settlement-stats) | Interface | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats) |
 | [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
-| [Decor and Leisure](#decor-and-leisure) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
 | [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
+| [More Leisure & Decor](#more-leisure--decor) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
 | [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
 | [Beaver Grand Kitchen](#beaver-grand-kitchen) | Food | A late-game kitchen for each faction, where 15 cooks work on three dishes at once | [Beaver Hearth & Harvest](#beaver-hearth--harvest), [Attached Storage](#attached-storage), Harmony, Mod Settings | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889790) · [mod.io](https://mod.io/g/timberborn/m/beaver-grand-kitchen) |
@@ -186,9 +186,9 @@ Tanks, crates, racks and cisterns that sit beside, under or on top of a workshop
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage)
 
-#### Decor and Leisure
+#### More Leisure & Decor
 
-Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with a Folktails and an Iron Teeth model. They use the needs the game already has. Safe to remove from a save.
+Formerly Decor and Leisure. Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with a Folktails and an Iron Teeth model. They use the needs the game already has. Safe to remove from a save.
 
 ![Dams and garden deck in the Folktails and Iron Teeth styles](pictures/decor-and-leisure.jpg)
 
