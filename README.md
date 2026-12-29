@@ -103,7 +103,7 @@ Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a n
 
 Workers who had no hat get one that fits their job, and fur, paws, tails and size give beavers more variety. Each faction has its own looks. It only changes how beavers look, and every part can be switched off with Mod Settings.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-better-beavers) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717)
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-beavers) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers)
 
 ### Better mods: interface
 
