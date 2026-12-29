@@ -38,6 +38,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 |---|---|---|---|---|---|
 | [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
 | [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
+| [Beaver House Paint](#beaver-house-paint) | Buildings | Beavers make paint and paint their homes | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint) |
 | [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
 | [More Leisure & Decor](#more-leisure--decor) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
@@ -58,7 +59,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Mod | Category | What it is for |
 |---|---|---|
 | Speed Timberborn | Performance | Quicker path finding for beavers in big towns |
-| House Paint | Buildings | Beavers make paint and paint their homes |
 | Beaver Engineering | Late game | Late-game electricity |
 
 ## On hold
@@ -184,13 +184,11 @@ Tanks, crates, racks and cisterns that sit beside, under or on top of a workshop
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage)
 
-#### More Leisure & Decor
+#### Beaver House Paint
 
-Formerly Decor and Leisure. Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with a Folktails and an Iron Teeth model. They use the needs the game already has. Safe to remove from a save.
+Beavers make six colours of paint for each faction and paint their homes in the favourite colour of the one who has lived there longest, or in the one you pick. They also paint for fun in a studio and hang the pictures in a gallery.
 
-![Dams and garden deck in the Folktails and Iron Teeth styles](pictures/decor-and-leisure.jpg)
-
-[Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure)
+[Code and full details](https://github.com/IsaacMujica/timberborn-house-paint) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint)
 
 #### Houses and Decorations
 
@@ -204,17 +202,25 @@ What the hoomans left behind: 31 small pieces to build your own ruin, 12 ready-m
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-hooman-ruins) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins)
 
-#### New Stairs
+#### More Leisure & Decor
 
-Ten stairs where every piece ends where the next one starts, so you need no platforms in between, and a railing for the edges of platforms and roofs. Each has its own Folktails and Iron Teeth model.
+Formerly Decor and Leisure. Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with a Folktails and an Iron Teeth model. They use the needs the game already has. Safe to remove from a save.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-new-stairs) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs)
+![Dams and garden deck in the Folktails and Iron Teeth styles](pictures/decor-and-leisure.jpg)
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure)
 
 #### More Reinforced Dams
 
 Formerly Reinforced Dams. Dams, levees and dirt walls that are 2, 3 or 5 blocks high and up to 5 wide, in one piece. Build a tall wall with one click, or strengthen a dam you already have without tearing down what stands on it.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-reinforced-dams) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams)
+
+#### New Stairs
+
+Ten stairs where every piece ends where the next one starts, so you need no platforms in between, and a railing for the edges of platforms and roofs. Each has its own Folktails and Iron Teeth model.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-new-stairs) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs)
 
 ### Other mods: food
 
