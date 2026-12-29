@@ -40,6 +40,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
 | [Decor and Leisure](#decor-and-leisure) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
 | [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
+| [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
 | [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
@@ -56,7 +57,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 |---|---|---|
 | Speed Timberborn | Performance | Quicker path finding for beavers in big towns |
 | House Paint | Buildings | Beavers make paint and paint their homes |
-| Hooman Ruins | Buildings | Ruined human buildings for your town and your own maps |
 | Hearth & Harvest | Food | A kitchen and a hall for each faction, with late-game food |
 | Grand Kitchen | Food | A late-game kitchen for each faction, an add-on to Hearth & Harvest |
 | Beaver Engineering | Late game | Late-game electricity |
@@ -199,6 +199,12 @@ Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with
 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style. Pick a design from pictures while you place it, and change it later for free. Safe to remove from a save.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations)
+
+#### More Hooman Ruins
+
+What the hoomans left behind: 31 small pieces to build your own ruin, 12 ready-made ruins and old beaver buildings for each faction. The map editor gets them too, with a tool that makes new ruins for you.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-hooman-ruins) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins)
 
 #### New Stairs
 
