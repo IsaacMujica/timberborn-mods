@@ -15,15 +15,18 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
 | [Package Beaver](#package-beaver) | For modders | Tool pack that [Better Beavers](#better-beavers) and other mods need, with a family book for your beavers | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342) · [mod.io](https://mod.io/g/timberborn/m/package-beaver) |
-| [Package Animation](#package-animation) | For modders | Tool pack for moving parts of buildings, needed by Better Animations (coming next) | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032) · [mod.io](https://mod.io/g/timberborn/m/package-animation) |
+| [Package Animation](#package-animation) | For modders | Tool pack for moving parts of buildings, needed by [Better Animations](#better-animations) | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032) · [mod.io](https://mod.io/g/timberborn/m/package-animation) |
 
 ### Better mods
 
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
 | [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
+| [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes and close behind it | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
 | [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
+| [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps) |
+| [Better Mods Window](#better-mods-window) | Interface | Search, filters and sorting in the game's Mods window | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window) |
 | [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics) |
 | [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701) · [mod.io](https://mod.io/g/timberborn/m/better-toolbar) |
 
@@ -49,10 +52,7 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 
 | Mod | Category | What it is for |
 |---|---|---|
-| Better Animations | Buildings | Doors that open when a beaver comes and close behind it |
 | Better Districts | Interface | Help with starting a new district ([how to use it](better-districts.md)) |
-| Better Heat Map | Interface | Maps of where beavers walk and how long their trips take |
-| Better Mods Window | Interface | Search, filters and sorting in the game's Mods window |
 
 ### Other mods coming next
 
@@ -95,7 +95,7 @@ The panel of a beaver shows where it came from and its family. For mods, it is o
 
 #### Package Animation
 
-A tool pack made from Better Animations, which needs it. Better Animations is the mod that gives buildings their doors, and it is coming next.
+A tool pack made from [Better Animations](#better-animations), which needs it. Better Animations is the mod that gives buildings their doors.
 
 Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a normal blueprint file. On its own it changes nothing in the game, so get it when another mod asks for it.
 
@@ -109,6 +109,14 @@ Workers who had no hat get one that fits their job, and fur, paws, tails and siz
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-beavers) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers)
 
+### Better mods: buildings
+
+#### Better Animations
+
+Gives 78 buildings of the game a door that opens when a beaver comes and closes behind it. Folktails get wooden leaves on rope hinges, Iron Teeth a door that rolls up. It is only for looks, and safe to remove from a save.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-animations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations)
+
 ### Better mods: interface
 
 #### Better Automations
@@ -117,11 +125,23 @@ Every sensor, counter, lever, relay, timer and memory of your town in one list, 
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-automations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations)
 
+#### Better Heat Map
+
+Adds maps to Better Maps that show where your beavers walk, where they are slow and where a road is missing. Follow one beaver through its day, and see the longest ways to work with tips for shortening them. It only watches, and saves nothing in your settlement.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-heat-map) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706)
+
 #### Better Maps
 
 One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Hide maps, put them in your own order and give them your own colors. Other mods can add their own live maps to it.
 
 [How to use it, and how to add your own map](better-maps.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps)
+
+#### Better Mods Window
+
+Search, filters, sorting and collections in the game's own Mods window. One switch turns a whole collection of mods on or off, and your own collection can go to Steam as a private one. Your load order stays as it is.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-mods-window) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window)
 
 #### Better Statistics
 
