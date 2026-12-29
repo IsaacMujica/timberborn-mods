@@ -43,6 +43,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
 | [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
+| [Beaver Commerce](#beaver-commerce) | Late game | Trade with towns beyond the map | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce) |
 
 ## Coming next
 
@@ -63,7 +64,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Hooman Ruins | Buildings | Ruined human buildings for your town and your own maps |
 | Hearth & Harvest | Food | A kitchen and a hall for each faction, with late-game food |
 | Grand Kitchen | Food | A late-game kitchen for each faction, an add-on to Hearth & Harvest |
-| Beaver Commerce | Late game | Trade with towns beyond the map |
 | Beaver Engineering | Late game | Late-game electricity |
 
 ## On hold
@@ -224,6 +224,14 @@ Workers read in a Library and get better at their job, and kits go to school bef
 Dead beavers are brought home: Folktails lay them in a grove under birches, and Iron Teeth put a plate with the name on the wall of a forge. Elders stop working for their last two days and sit together in a warm place.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-last-farewell) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell)
+
+### Other mods: late game
+
+#### Beaver Commerce
+
+For the time after your Wonder. Each launch founds a town far away that trades with you by contract, and teams of scouts travel up the river, write letters and ask you what to do.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-beaver-commerce) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce)
 
 ## Found a problem?
 
