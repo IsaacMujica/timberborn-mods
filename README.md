@@ -40,8 +40,8 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
 | [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
 | [Beaver House Paint](#beaver-house-paint) | Buildings | Beavers make paint and paint their homes | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint) |
-| [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
+| [More Houses & Decor](#more-houses--decor) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
 | [More Leisure & Decor](#more-leisure--decor) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
 | [More Reinforced Dams](#more-reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
@@ -199,17 +199,17 @@ Beavers make six colours of paint for each faction and paint their homes in the 
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-house-paint) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint)
 
-#### Houses and Decorations
-
-48 decorations for walls, windows and doors, and four new houses, for each faction in its own style. Pick a design from pictures while you place it, and change it later for free. Safe to remove from a save.
-
-[Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations)
-
 #### More Hooman Ruins
 
 What the hoomans left behind: 31 small pieces to build your own ruin, 12 ready-made ruins and old beaver buildings for each faction. The map editor gets them too, with a tool that makes new ruins for you.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-hooman-ruins) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins)
+
+#### More Houses & Decor
+
+Formerly Houses and Decorations. 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style. Give every design its own toolbar button or pick it from pictures while you place it, and change it later for free. Safe to remove from a save.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations)
 
 #### More Leisure & Decor
 
