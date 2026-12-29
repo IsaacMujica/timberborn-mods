@@ -50,6 +50,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
 | [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
 | [Beaver Commerce](#beaver-commerce) | Late game | Trade with towns beyond the map | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce) |
+| [Beaver Engineering](#beaver-engineering) | Late game | Late-game electricity | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865946383) · [mod.io](https://mod.io/g/timberborn/m/beaver-engineering) |
 
 ## Coming next
 
@@ -60,7 +61,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Mod | Category | What it is for |
 |---|---|---|
 | Speed Timberborn | Performance | Quicker path finding for beavers in big towns |
-| Beaver Engineering | Late game | Late-game electricity |
 
 ## On hold
 
@@ -266,6 +266,12 @@ Dead beavers are brought home: Folktails lay them in a grove under birches, and 
 For the time after your Wonder. Each launch founds a town far away that trades with you by contract, and teams of scouts travel up the river, write letters and ask you what to do.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-beaver-commerce) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce)
+
+#### Beaver Engineering
+
+Motors that let a few beavers do the work of many, a power plant you build piece by piece, batteries that stack, and a tower that shares out scarce power.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-beaver-engineering) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865946383) · [mod.io](https://mod.io/g/timberborn/m/beaver-engineering)
 
 ## Found a problem?
 
