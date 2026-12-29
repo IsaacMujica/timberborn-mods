@@ -23,6 +23,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 |---|---|---|---|---|---|
 | [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
 | [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes and close behind it | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
+| [Better Good Piles](#better-good-piles) | Goods | Beavers take goods from dropped piles first | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865927651) · [mod.io](https://mod.io/g/timberborn/m/better-good-piles) |
 | [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
 | [Better Districts](#better-districts) | Interface | Help with starting a new district | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876105) · [mod.io](https://mod.io/g/timberborn/m/better-districts) |
 | [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [mod.io](https://mod.io/g/timberborn/m/better-heat-map) |
@@ -111,6 +112,14 @@ Workers who had no hat get one that fits their job, and fur, paws, tails and siz
 Gives 78 buildings of the game a door that opens when a beaver comes and closes behind it. Folktails get wooden leaves on rope hinges, Iron Teeth a door that rolls up. It is only for looks, and safe to remove from a save.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-animations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations)
+
+### Better mods: goods
+
+#### Better Good Piles
+
+When you demolish a building, its goods stay in a pile on the ground. Beavers that build nearby take them from there first, before they walk to a storage. Piles that nobody needs are still hauled away.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-good-piles) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865927651) · [mod.io](https://mod.io/g/timberborn/m/better-good-piles)
 
 ### Better mods: interface
 
