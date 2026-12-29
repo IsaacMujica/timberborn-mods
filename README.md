@@ -14,8 +14,8 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 | Mod | Category | What it does | Needs | Status |
 |---|---|---|---|---|
-| [Package Beaver](#package-beaver) | For modders | A family book for your beavers, and a shared way for mods to change them | Harmony | Public |
-| [Package Animation](#package-animation) | For modders | Moving parts for buildings, from a blueprint file | Nothing | Public |
+| [Package Beaver](#package-beaver) | For modders | Tool pack that [Better Beavers](#better-beavers) and other mods need, with a family book for your beavers | Harmony | Public |
+| [Package Animation](#package-animation) | For modders | Tool pack for moving parts of buildings, needed by Better Animations (coming next) | Nothing | Public |
 
 ### Better mods
 
@@ -87,11 +87,15 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 
 #### Package Beaver
 
+A tool pack made from [Better Beavers](#better-beavers), which needs it. Better Beavers is the mod that gives your beavers new looks.
+
 The panel of a beaver shows where it came from and its family. For mods, it is one shared way to change beavers, so several of them can work on the same beaver.
 
 [Code, guide and samples](https://github.com/IsaacMujica/timberborn-package-beaver) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342)
 
 #### Package Animation
+
+A tool pack made from Better Animations, which needs it. Better Animations is the mod that gives buildings their doors, and it is coming next.
 
 Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a normal blueprint file. On its own it changes nothing in the game, so get it when another mod asks for it.
 
