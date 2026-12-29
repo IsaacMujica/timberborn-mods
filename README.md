@@ -24,7 +24,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
 | [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes and close behind it | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
 | [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
-| [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) |
+| [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [mod.io](https://mod.io/g/timberborn/m/better-heat-map) |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps) |
 | [Better Mods Window](#better-mods-window) | Interface | Search, filters and sorting in the game's Mods window | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window) |
 | [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics) |
@@ -129,7 +129,7 @@ Every sensor, counter, lever, relay, timer and memory of your town in one list, 
 
 Adds maps to Better Maps that show where your beavers walk, where they are slow and where a road is missing. Follow one beaver through its day, and see the longest ways to work with tips for shortening them. It only watches, and saves nothing in your settlement.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-better-heat-map) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706)
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-heat-map) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [mod.io](https://mod.io/g/timberborn/m/better-heat-map)
 
 #### Better Maps
 
