@@ -22,9 +22,10 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | Mod | Category | What it does | Needs | Status |
 |---|---|---|---|---|
 | [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public |
+| [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public |
 | [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming |
-| [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public, update coming |
+| [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public |
 
 ### Other mods
 
@@ -32,11 +33,13 @@ Each list starts with the packages for modders, then the Better mods, then the o
 |---|---|---|---|---|
 | [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming |
 | [Settlement Stats](#settlement-stats) | Interface | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) | Public, update coming |
-| [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public, update coming |
+| [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public |
 | [Decor and Leisure](#decor-and-leisure) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public, update coming |
 | [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public |
-| [New Stairs](#new-stairs) | Buildings | Nine stairs that stack | Nothing | Public, update coming |
+| [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public |
 | [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming |
+| [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public |
+| [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public |
 
 ## Coming next
 
@@ -47,7 +50,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Mod | Category | What it is for |
 |---|---|---|
 | Better Animations | Buildings | Doors that open when a beaver comes and close behind it |
-| Better Automations | Interface | A tab in Manage settlement with all your automation |
 | Better Districts | Interface | Help with starting a new district ([how to use it](better-districts.md)) |
 | Better Heat Map | Interface | Maps of where beavers walk and how long their trips take |
 | Better Mods Window | Interface | Search, filters and sorting in the game's Mods window |
@@ -59,8 +61,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 | Speed Timberborn | Performance | Quicker path finding for beavers in big towns |
 | House Paint | Buildings | Beavers make paint and paint their homes |
 | Hooman Ruins | Buildings | Ruined human buildings for your town and your own maps |
-| Beaver Library | Learning and care | Libraries where beavers learn, and schools for kits |
-| Last Farewell | Learning and care | Care for elders, and a goodbye when a beaver dies |
 | Hearth & Harvest | Food | A kitchen and a hall for each faction, with late-game food |
 | Grand Kitchen | Food | A late-game kitchen for each faction, an add-on to Hearth & Harvest |
 | Beaver Commerce | Late game | Trade with towns beyond the map |
@@ -107,6 +107,12 @@ Workers who had no hat get one that fits their job, and fur, paws, tails and siz
 
 ### Better mods: interface
 
+#### Better Automations
+
+Every sensor, counter, lever, relay, timer and memory of your town in one list, grouped by what it measures, with the buildings each one runs. Copy them, move buildings from one to another, and get clear names for all of them.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-automations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations)
+
 #### Better Maps
 
 One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Hide maps, put them in your own order and give them your own colors. Other mods can add their own live maps to it.
@@ -125,7 +131,7 @@ Hide what you don't use, pin favorites, drag buildings into your own order, and 
 
 ![The quick bar: favorites, search and recent tools above the toolbar](pictures/better-toolbar.gif)
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-better-toolbar) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701)
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-toolbar) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701) · [mod.io](https://mod.io/g/timberborn/m/better-toolbar)
 
 ### Other mods: performance
 
@@ -153,7 +159,7 @@ Adds search and filters for goods, buildings and workers, plus three tabs: where
 
 Tanks, crates, racks and cisterns that sit beside, under or on top of a workshop and stock only that workshop. Storage can also hold what the building makes, so it keeps working when its own room is full. Safe to remove from a save.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034)
+[Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage)
 
 #### Decor and Leisure
 
@@ -171,15 +177,29 @@ Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with
 
 #### New Stairs
 
-Nine stairs where every piece ends where the next one starts, so you need no platforms in between. Each has its own Folktails and Iron Teeth model.
+Ten stairs where every piece ends where the next one starts, so you need no platforms in between, and a railing for the edges of platforms and roofs. Each has its own Folktails and Iron Teeth model.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-new-stairs) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113)
+[Code and full details](https://github.com/IsaacMujica/timberborn-new-stairs) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs)
 
 #### Reinforced Dams
 
 Dams, levees and dirt walls that are 2, 3 or 5 blocks high and up to 5 wide, in one piece. Build a tall wall with one click, or strengthen a dam you already have without tearing down what stands on it. Its code comes here with the next version.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218)
+
+### Other mods: learning and care
+
+#### Beaver Library
+
+Workers read in a Library and get better at their job, and kits go to school before their first one. Folktails build an Academy that grows with wings. Iron Teeth print Technical Manuals and train their kits in powered halls.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-beaver-library) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library)
+
+#### Last Farewell
+
+Dead beavers are brought home: Folktails lay them in a grove under birches, and Iron Teeth put a plate with the name on the wall of a forge. Elders stop working for their last two days and sit together in a warm place.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-last-farewell) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell)
 
 ## Found a problem?
 
