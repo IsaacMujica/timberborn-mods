@@ -37,7 +37,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
-| [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
+| [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
 | [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
 | [Beaver House Paint](#beaver-house-paint) | Buildings | Beavers make paint and paint their homes | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint) |
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
@@ -179,9 +179,11 @@ Hide what you don't use, pin favorites, drag buildings into your own order, and 
 
 #### Speed Load
 
-Formerly Load Speed. Does the slow steps of the load in a faster way, so you get the same settlement sooner. Saves are also written in the background. Every fix has its own switch, and the mod stores nothing in your save.
+Formerly Load Speed. Does the slow steps of the load in a faster way, so you get the same settlement sooner. Saving usually freezes the game for a shorter time too. The mod stores nothing in your save. Mod Settings is optional: with it, every fix has its own switch.
 
-On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 (one start) and about 145 s with 0.17.8 (two starts, same PC). Peak memory while loading fell from about 23 GB with 0.14.0 to about 17 GB. That city is far bigger than most, and small saves gain less.
+On a save with 1,557 beavers and bots, loading went from about 3 minutes to 1 minute 20 seconds, and the game used 12 GB of memory at most instead of 26 GB (one PC, one start each).
+
+On a bigger save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 (one start) and about 145 s with 0.17.8 (two starts, same PC). It was not measured again with later versions. That city is far bigger than most, and small saves gain less.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-load-speed) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed)
 
