@@ -1,8 +1,8 @@
 # How to use Better Districts
 
-**Not released yet.** The mod is still being tested. It comes to the Steam Workshop and mod.io after that, and the links will be here.
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876105) · [mod.io](https://mod.io/g/timberborn/m/better-districts) · [Code and full details](https://github.com/IsaacMujica/timberborn-better-districts)
 
-Helpers for starting a new district. This page is for version 0.2.0.1. It needs Timberborn 1.1.2.9 or newer and no other mod. It saves nothing in your settlement, so you can add or remove it at any time.
+Helpers for starting a new district. This page is for version 0.2.0.6. It needs Timberborn 1.1.2.9 or newer and no other mod. It saves nothing in your settlement, so you can add or remove it at any time.
 
 ## Start a new district, step by step
 
@@ -11,11 +11,11 @@ Helpers for starting a new district. This page is for version 0.2.0.1. It needs 
    - the **orange tiles**: the nearest place where a District Crossing fits,
    - the **red tiles**: path to delete first,
    - the **blue tiles**: road that is still missing.
-2. **Look at the panel** at the top left. It counts the beds, jobs and storage each side would get, and names buildings that would end up without a district.
+2. **Look at the panel** at the top left. It counts the beds, jobs and storage each side would get, and names buildings that would end up without a district. Roads you have planned but not built yet count too, so the numbers can differ from the game's own, which count built roads only.
 3. **Delete the red tiles and place the District Crossing** on the orange ones. The marks stay while you do that.
 4. **Place the District Center** at the same spot as before.
 5. **Select the new District Center.** A checklist shows what is still missing. Each **Open** button takes you to the right building or window.
-6. **Press "Send adults"** to ask for a crew. You see how many adults the old district keeps. You can change the number later in the Migration tab.
+6. **Press "Send a crew"** to ask for a crew. You see how many adults the old district keeps. You can change the number later in the Migration tab.
 
 ## Why the middle?
 

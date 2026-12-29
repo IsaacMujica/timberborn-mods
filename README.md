@@ -24,6 +24,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
 | [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes and close behind it | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
 | [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
+| [Better Districts](#better-districts) | Interface | Help with starting a new district | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876105) · [mod.io](https://mod.io/g/timberborn/m/better-districts) |
 | [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [mod.io](https://mod.io/g/timberborn/m/better-heat-map) |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps) |
 | [Better Mods Window](#better-mods-window) | Interface | Search, filters and sorting in the game's Mods window | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window) |
@@ -48,12 +49,6 @@ Each list starts with the packages for modders, then the Better mods, then the o
 ## Coming next
 
 These are being tested. They aren't on the Steam Workshop yet, and details can still change.
-
-### Better mods coming next
-
-| Mod | Category | What it is for |
-|---|---|---|
-| Better Districts | Interface | Help with starting a new district ([how to use it](better-districts.md)) |
 
 ### Other mods coming next
 
@@ -124,6 +119,12 @@ Gives 78 buildings of the game a door that opens when a beaver comes and closes 
 Every sensor, counter, lever, relay, timer and memory of your town in one list, grouped by what it measures, with the buildings each one runs. Copy them, move buildings from one to another, and get clear names for all of them.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-automations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations)
+
+#### Better Districts
+
+Shows the middle of the road between two District Centers and where a crossing fits, what a new district still needs, and what slows a crossing most. It can also move a District Center. No new buildings, and nothing is saved in your settlement.
+
+[How to use it](better-districts.md) · [Code and full details](https://github.com/IsaacMujica/timberborn-better-districts) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876105) · [mod.io](https://mod.io/g/timberborn/m/better-districts)
 
 #### Better Heat Map
 
