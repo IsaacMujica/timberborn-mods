@@ -21,6 +21,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 | Mod | Category | What it does | Needs | Status |
 |---|---|---|---|---|
+| [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public |
 | [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming |
 | [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public, update coming |
@@ -45,7 +46,6 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 
 | Mod | Category | What it is for |
 |---|---|---|
-| Better Beavers | Beavers | Job hats and more variety in fur, paws and tails |
 | Better Animations | Buildings | Doors that open when a beaver comes and close behind it |
 | Better Automations | Interface | A tab in Manage settlement with all your automation |
 | Better Districts | Interface | Help with starting a new district ([how to use it](better-districts.md)) |
@@ -96,6 +96,14 @@ The panel of a beaver shows where it came from and its family. For mods, it is o
 Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a normal blueprint file. On its own it changes nothing in the game, so get it when another mod asks for it.
 
 [Code, guide and sample](https://github.com/IsaacMujica/timberborn-package-animation) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032)
+
+### Better mods: beavers
+
+#### Better Beavers
+
+Workers who had no hat get one that fits their job, and fur, paws, tails and size give beavers more variety. Each faction has its own looks. It only changes how beavers look, and every part can be switched off with Mod Settings.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-beavers) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717)
 
 ### Better mods: interface
 
