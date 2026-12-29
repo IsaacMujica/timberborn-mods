@@ -43,6 +43,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
 | [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
+| [Beaver Hearth & Harvest](#beaver-hearth--harvest) | Food | A kitchen and a hall for each faction, with late-game food | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest) |
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
 | [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
 | [Beaver Commerce](#beaver-commerce) | Late game | Trade with towns beyond the map | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce) |
@@ -57,8 +58,7 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 |---|---|---|
 | Speed Timberborn | Performance | Quicker path finding for beavers in big towns |
 | House Paint | Buildings | Beavers make paint and paint their homes |
-| Hearth & Harvest | Food | A kitchen and a hall for each faction, with late-game food |
-| Grand Kitchen | Food | A late-game kitchen for each faction, an add-on to Hearth & Harvest |
+| Grand Kitchen | Food | A late-game kitchen for each faction, an add-on to [Beaver Hearth & Harvest](#beaver-hearth--harvest) |
 | Beaver Engineering | Late game | Late-game electricity |
 
 ## On hold
@@ -217,6 +217,14 @@ Ten stairs where every piece ends where the next one starts, so you need no plat
 Dams, levees and dirt walls that are 2, 3 or 5 blocks high and up to 5 wide, in one piece. Build a tall wall with one click, or strengthen a dam you already have without tearing down what stands on it. Its code comes here with the next version.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams)
+
+### Other mods: food
+
+#### Beaver Hearth & Harvest
+
+Cook dishes from the crops you already grow, and serve a shared meal in the Feast Hall of the Folktails or the Mess Hall of the Iron Teeth. The dishes fill a new need, for more wellbeing in a grown town.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-hearth-and-harvest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest)
 
 ### Other mods: learning and care
 
