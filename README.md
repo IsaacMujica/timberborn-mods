@@ -21,7 +21,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 | Mod | Category | What it does | Needs | Status |
 |---|---|---|---|---|
-| [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public, update coming |
+| [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public |
 | [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming |
 | [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public, update coming |
 
@@ -101,9 +101,9 @@ Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a n
 
 #### Better Maps
 
-One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Other mods can add their own live maps to it.
+One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Hide maps, put them in your own order and give them your own colors. Other mods can add their own live maps to it.
 
-[How to use it, and how to add your own map](better-maps.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641)
+[How to use it, and how to add your own map](better-maps.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps)
 
 #### Better Statistics
 
