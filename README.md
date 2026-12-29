@@ -85,7 +85,7 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 
 A tool pack made from [Better Beavers](#better-beavers), which needs it. Better Beavers is the mod that gives your beavers new looks.
 
-The panel of a beaver shows where it came from and its family. For mods, it is one shared way to change beavers, so several of them can work on the same beaver.
+The panel of a beaver shows where it came from and its family, with a picture of how it really looks. For mods, it is one shared way to change beavers and bots, so several of them can work on the same beaver.
 
 [Code, guide and samples](https://github.com/IsaacMujica/timberborn-package-beaver) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342) · [mod.io](https://mod.io/g/timberborn/m/package-beaver)
 
