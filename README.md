@@ -2,7 +2,7 @@
 
 Mods for [Timberborn](https://store.steampowered.com/app/1062090/Timberborn/) 1.1.2.9 and later. This page lists every one with its status:
 
-- **[Public](#public)**: you can install it now from the Steam Workshop, one by one or as [the whole collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3859524810). Most public mods have their own repository with their code.
+- **[Public](#public)**: you can install it now from the Steam Workshop or from mod.io. Use one of the two, not both. On Steam you can also take [the whole collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3859524810). Most public mods have their own repository with their code.
 - **[Coming next](#coming-next)**: being tested, so you can't install it yet.
 - **[On hold](#on-hold)**: paused for now.
 
@@ -12,34 +12,34 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 ### Packages
 
-| Mod | Category | What it does | Needs | Status |
-|---|---|---|---|---|
-| [Package Beaver](#package-beaver) | For modders | Tool pack that [Better Beavers](#better-beavers) and other mods need, with a family book for your beavers | Harmony | Public |
-| [Package Animation](#package-animation) | For modders | Tool pack for moving parts of buildings, needed by Better Animations (coming next) | Nothing | Public |
+| Mod | Category | What it does | Needs | Status | Get it |
+|---|---|---|---|---|---|
+| [Package Beaver](#package-beaver) | For modders | Tool pack that [Better Beavers](#better-beavers) and other mods need, with a family book for your beavers | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342) · [mod.io](https://mod.io/g/timberborn/m/package-beaver) |
+| [Package Animation](#package-animation) | For modders | Tool pack for moving parts of buildings, needed by Better Animations (coming next) | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032) · [mod.io](https://mod.io/g/timberborn/m/package-animation) |
 
 ### Better mods
 
-| Mod | Category | What it does | Needs | Status |
-|---|---|---|---|---|
-| [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public |
-| [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public |
-| [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public |
-| [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming |
-| [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public |
+| Mod | Category | What it does | Needs | Status | Get it |
+|---|---|---|---|---|---|
+| [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
+| [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
+| [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps) |
+| [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics) |
+| [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701) · [mod.io](https://mod.io/g/timberborn/m/better-toolbar) |
 
 ### Other mods
 
-| Mod | Category | What it does | Needs | Status |
-|---|---|---|---|---|
-| [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming |
-| [Settlement Stats](#settlement-stats) | Interface | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) | Public, update coming |
-| [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public |
-| [Decor and Leisure](#decor-and-leisure) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public, update coming |
-| [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public |
-| [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public |
-| [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming |
-| [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public |
-| [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public |
+| Mod | Category | What it does | Needs | Status | Get it |
+|---|---|---|---|---|---|
+| [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
+| [Settlement Stats](#settlement-stats) | Interface | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats) |
+| [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
+| [Decor and Leisure](#decor-and-leisure) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
+| [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
+| [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
+| [Reinforced Dams](#reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
+| [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
+| [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
 
 ## Coming next
 
@@ -91,7 +91,7 @@ A tool pack made from [Better Beavers](#better-beavers), which needs it. Better 
 
 The panel of a beaver shows where it came from and its family. For mods, it is one shared way to change beavers, so several of them can work on the same beaver.
 
-[Code, guide and samples](https://github.com/IsaacMujica/timberborn-package-beaver) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342)
+[Code, guide and samples](https://github.com/IsaacMujica/timberborn-package-beaver) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865357342) · [mod.io](https://mod.io/g/timberborn/m/package-beaver)
 
 #### Package Animation
 
@@ -99,7 +99,7 @@ A tool pack made from Better Animations, which needs it. Better Animations is th
 
 Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a normal blueprint file. On its own it changes nothing in the game, so get it when another mod asks for it.
 
-[Code, guide and sample](https://github.com/IsaacMujica/timberborn-package-animation) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032)
+[Code, guide and sample](https://github.com/IsaacMujica/timberborn-package-animation) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032) · [mod.io](https://mod.io/g/timberborn/m/package-animation)
 
 ### Better mods: beavers
 
@@ -127,7 +127,7 @@ One live map in the corner of your screen: the town from above, water depth, bad
 
 Puts every tab of the Manage settlement window in sight, with search, filters and sorting in one place and your own colors. Other mods can add to every part of the window.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-better-statistics) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334)
+[Code and full details](https://github.com/IsaacMujica/timberborn-better-statistics) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics)
 
 #### Better Toolbar
 
@@ -145,7 +145,7 @@ Formerly Load Speed. Does the slow steps of the load in a faster way, so you get
 
 On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 (one start) and about 145 s with 0.17.8 (two starts, same PC). Peak memory while loading fell from about 23 GB with 0.14.0 to about 17 GB. That city is far bigger than most, and small saves gain less.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-load-speed) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381)
+[Code and full details](https://github.com/IsaacMujica/timberborn-load-speed) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed)
 
 ### Other mods: interface
 
@@ -155,7 +155,7 @@ Adds search and filters for goods, buildings and workers, plus three tabs: where
 
 ![The Good flow tab, listing the buildings that hold, use and make each good](pictures/settlement-stats.jpg)
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-settlement-stats) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445)
+[Code and full details](https://github.com/IsaacMujica/timberborn-settlement-stats) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats)
 
 ### Other mods: buildings
 
@@ -171,13 +171,13 @@ Hot springs, a Ferris wheel, great trees, roofs, walls, dams and more, each with
 
 ![Dams and garden deck in the Folktails and Iron Teeth styles](pictures/decor-and-leisure.jpg)
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030)
+[Code and full details](https://github.com/IsaacMujica/timberborn-decor-and-leisure) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure)
 
 #### Houses and Decorations
 
 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style. Pick a design from pictures while you place it, and change it later for free. Safe to remove from a save.
 
-[Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175)
+[Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations)
 
 #### New Stairs
 
@@ -189,7 +189,7 @@ Ten stairs where every piece ends where the next one starts, so you need no plat
 
 Dams, levees and dirt walls that are 2, 3 or 5 blocks high and up to 5 wide, in one piece. Build a tall wall with one click, or strengthen a dam you already have without tearing down what stands on it. Its code comes here with the next version.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams)
 
 ### Other mods: learning and care
 
