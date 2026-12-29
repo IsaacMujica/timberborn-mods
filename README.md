@@ -27,7 +27,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps) |
 | [Better Mods Window](#better-mods-window) | Interface | Search, filters and sorting in the game's Mods window | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window) |
-| [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics) |
+| [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics) |
 | [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701) · [mod.io](https://mod.io/g/timberborn/m/better-toolbar) |
 
 ### Other mods
