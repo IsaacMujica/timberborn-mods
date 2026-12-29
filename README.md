@@ -28,6 +28,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Better Heat Map](#better-heat-map) | Interface | Maps of where beavers walk and how long their trips take | [Better Maps](#better-maps), Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821706) · [mod.io](https://mod.io/g/timberborn/m/better-heat-map) |
 | [Better Maps](#better-maps) | Interface | A live map in the corner, with a toolbar of maps | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps) |
 | [Better Mods Window](#better-mods-window) | Interface | Search, filters and sorting in the game's Mods window | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window) |
+| [Better Settlement Stats](#better-settlement-stats) | Interface | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats) |
 | [Better Statistics](#better-statistics) | Interface | Every tab, search, filters and sorting in Manage settlement | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3863612334) · [mod.io](https://mod.io/g/timberborn/m/better-statistics) |
 | [Better Toolbar](#better-toolbar) | Interface | Search, hide, reorder and pin buildings | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860876701) · [mod.io](https://mod.io/g/timberborn/m/better-toolbar) |
 
@@ -36,7 +37,6 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
 | [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony, Mod Settings | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
-| [Settlement Stats](#settlement-stats) | Interface | More filters, sorting and tabs in Manage settlement | Harmony, [Better Statistics](#better-statistics) | Public, update coming | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats) |
 | [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
 | [Houses and Decorations](#houses-and-decorations) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
@@ -144,6 +144,14 @@ Search, filters, sorting and collections in the game's own Mods window. One swit
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-mods-window) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821583) · [mod.io](https://mod.io/g/timberborn/m/better-mods-window)
 
+#### Better Settlement Stats
+
+Formerly Settlement Stats. Adds search and filters for goods, buildings and workers, plus three tabs: where each good is made and used, the state of every power network, and all your automation in one list. Each part can be switched off.
+
+![The Good flow tab, listing the buildings that hold, use and make each good](pictures/settlement-stats.jpg)
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-settlement-stats) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats)
+
 #### Better Statistics
 
 Puts every tab of the Manage settlement window in sight, with search, filters and sorting in one place and your own colors. Other mods can add to every part of the window.
@@ -167,16 +175,6 @@ Formerly Load Speed. Does the slow steps of the load in a faster way, so you get
 On one save with 2,300 beavers and more than 150 mods, loading took 384 s with version 0.8.1 (one start) and about 145 s with 0.17.8 (two starts, same PC). Peak memory while loading fell from about 23 GB with 0.14.0 to about 17 GB. That city is far bigger than most, and small saves gain less.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-load-speed) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed)
-
-### Other mods: interface
-
-#### Settlement Stats
-
-Adds search and filters for goods, buildings and workers, plus three tabs: where each good is made and used, the state of every power network, and all your automation in one list. Each part can be switched off.
-
-![The Good flow tab, listing the buildings that hold, use and make each good](pictures/settlement-stats.jpg)
-
-[Code and full details](https://github.com/IsaacMujica/timberborn-settlement-stats) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859468445) · [mod.io](https://mod.io/g/timberborn/m/settlement-stats)
 
 ### Other mods: buildings
 
