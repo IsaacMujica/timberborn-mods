@@ -209,7 +209,7 @@ What the hoomans left behind: 31 small pieces to build your own ruin, 12 ready-m
 
 #### More Houses & Decor
 
-Formerly Houses and Decorations. 48 decorations for walls, windows and doors, and four new houses, for each faction in its own style. Give every design its own toolbar button or pick it from pictures while you place it, and change it later for free. Safe to remove from a save.
+Formerly Houses and Decorations. 48 decorations for walls, windows and doors, and five new homes, for each faction in its own style. One of them keeps its beavers warm and fills a new need. Give every design its own toolbar button or pick it from pictures while you place it, and change it later for free. Safe to remove from a save.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-houses-and-decorations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations)
 
