@@ -22,7 +22,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
 | [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
-| [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes and close behind it | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
+| [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes, and gauges that show how full a tank is | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
 | [Better Good Piles](#better-good-piles) | Goods | Beavers take goods from dropped piles first | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865927651) · [mod.io](https://mod.io/g/timberborn/m/better-good-piles) |
 | [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
 | [Better Districts](#better-districts) | Interface | Help with starting a new district | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876105) · [mod.io](https://mod.io/g/timberborn/m/better-districts) |
@@ -91,9 +91,9 @@ The panel of a beaver shows where it came from and its family, with a picture of
 
 #### Package Animation
 
-A tool pack made from [Better Animations](#better-animations), which needs it. Better Animations is the mod that gives buildings their doors.
+A tool pack made from [Better Animations](#better-animations), which needs it. Better Animations is the mod that gives buildings their doors and tanks their gauges.
 
-Lets a mod move parts of buildings, such as a lid, a shutter or a door, from a normal blueprint file. On its own it changes nothing in the game, so get it when another mod asks for it.
+Lets a mod move parts of buildings, such as a lid, a shutter, a gauge or a door, from a normal blueprint file. Parts can move for a beaver, for work, power, weather or an automation signal, or show a level, and can be put on buildings that already exist. On its own it changes nothing in the game, so get it when another mod asks for it.
 
 [Code, guide and sample](https://github.com/IsaacMujica/timberborn-package-animation) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865283032) · [mod.io](https://mod.io/g/timberborn/m/package-animation)
 
@@ -109,7 +109,7 @@ Workers who had no hat get one that fits their job, and fur, paws, tails and siz
 
 #### Better Animations
 
-Gives 78 buildings of the game a door that opens when a beaver comes and closes behind it. Folktails get wooden leaves on rope hinges, Iron Teeth a door that rolls up. It is only for looks, and safe to remove from a save.
+Gives 78 buildings of the game a door that opens when a beaver comes and closes behind it. Folktails get wooden leaves on rope hinges, Iron Teeth a door that rolls up. Every small, medium and large tank gets a gauge that shows how full it is. It is only for looks, and safe to remove from a save.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-animations) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations)
 
