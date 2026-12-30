@@ -48,7 +48,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [Beaver Grand Kitchen](#beaver-grand-kitchen) | Food | A late-game kitchen for each faction, where 15 cooks work on three dishes at once | [Beaver Hearth & Harvest](#beaver-hearth--harvest), [Attached Storage](#attached-storage), Harmony, Mod Settings | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889790) · [mod.io](https://mod.io/g/timberborn/m/beaver-grand-kitchen) |
 | [Beaver Hearth & Harvest](#beaver-hearth--harvest) | Food | A kitchen and a hall for each faction, with late-game food | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest) |
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits and grown-ups | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
-| [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
+| [Beaver Last Farewell](#beaver-last-farewell) | Learning and care | Care for elders, a goodbye when a beaver dies, and a town memorial | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
 | [Beaver Commerce](#beaver-commerce) | Late game | Trade with towns beyond the map | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce) |
 | [Beaver Engineering](#beaver-engineering) | Late game | Late-game electricity | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865946383) · [mod.io](https://mod.io/g/timberborn/m/beaver-engineering) |
 
@@ -255,9 +255,9 @@ Workers read in a Library and get better at their job, and kits go to school bef
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-beaver-library) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library)
 
-#### Last Farewell
+#### Beaver Last Farewell
 
-Dead beavers are brought home: Folktails lay them in a grove under birches, and Iron Teeth put a plate with the name on the wall of a forge. Elders stop working for their last two days and sit together in a warm place.
+Dead beavers are brought home: Folktails lay them in a grove under birches, and Iron Teeth put a plate with the name on the wall of a forge. Elders stop working for their last two days and sit together in a warm place. Late in the game, a town memorial keeps every name for good. Until 0.6.1.3 the mod was called Last Farewell.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-last-farewell) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell)
 
