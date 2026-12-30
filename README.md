@@ -47,7 +47,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
 | [Beaver Grand Kitchen](#beaver-grand-kitchen) | Food | A late-game kitchen for each faction, where 15 cooks work on three dishes at once | [Beaver Hearth & Harvest](#beaver-hearth--harvest), [Attached Storage](#attached-storage), Harmony, Mod Settings | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889790) · [mod.io](https://mod.io/g/timberborn/m/beaver-grand-kitchen) |
 | [Beaver Hearth & Harvest](#beaver-hearth--harvest) | Food | A kitchen and a hall for each faction, with late-game food | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest) |
-| [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
+| [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits and grown-ups | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
 | [Last Farewell](#last-farewell) | Learning and care | Care for elders, and a goodbye when a beaver dies | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
 | [Beaver Commerce](#beaver-commerce) | Late game | Trade with towns beyond the map | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce) |
 | [Beaver Engineering](#beaver-engineering) | Late game | Late-game electricity | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865946383) · [mod.io](https://mod.io/g/timberborn/m/beaver-engineering) |
@@ -251,7 +251,7 @@ Cook dishes from the crops you already grow, and serve a shared meal in the Feas
 
 #### Beaver Library
 
-Workers read in a Library and get better at their job, and kits go to school before their first one. Folktails build an Academy that grows with wings. Iron Teeth print Technical Manuals and train their kits in powered halls.
+Workers read in a Library and get better at their job, and kits go to school before their first one. Folktails build an Academy that grows with wings. Iron Teeth print Technical Manuals and train their kits in powered halls. Grown-ups can go to school too, so their next new job starts at up to level 4.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-beaver-library) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library)
 
