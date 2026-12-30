@@ -46,7 +46,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | [More Reinforced Dams](#more-reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
 | [Beaver Grand Kitchen](#beaver-grand-kitchen) | Food | A late-game kitchen for each faction, where 15 cooks work on three dishes at once | [Beaver Hearth & Harvest](#beaver-hearth--harvest), [More Attached Storage](#more-attached-storage), Harmony, Mod Settings | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889790) · [mod.io](https://mod.io/g/timberborn/m/beaver-grand-kitchen) |
-| [Beaver Hearth & Harvest](#beaver-hearth--harvest) | Food | A kitchen and a hall for each faction, with late-game food | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest) |
+| [Beaver Hearth & Harvest](#beaver-hearth--harvest) | Food | A kitchen and a hall for each faction, with late-game food and travel food | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest) |
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits and grown-ups | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
 | [Beaver Last Farewell](#beaver-last-farewell) | Learning and care | Care for elders, a goodbye when a beaver dies, and a town memorial | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
 | [Beaver Commerce](#beaver-commerce) | Late game | Trade with towns beyond the map | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce) |
@@ -243,7 +243,7 @@ An add-on to Beaver Hearth & Harvest. One large kitchen for each faction, where 
 
 #### Beaver Hearth & Harvest
 
-Cook dishes from the crops you already grow, and serve a shared meal in the Feast Hall of the Folktails or the Mess Hall of the Iron Teeth. The dishes fill a new need, for more wellbeing in a grown town.
+Cook dishes from the crops you already grow, and serve a shared meal in the Feast Hall of the Folktails or the Mess Hall of the Iron Teeth. The dishes fill a new need, for more wellbeing in a grown town. A Trail Pantry and a Tin Line pack travel food, and with Beaver Commerce scouts can take it on expeditions.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-hearth-and-harvest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest)
 
