@@ -1,6 +1,6 @@
 # How to use Better Maps
 
-One live map in the corner of your screen, with a toolbar to pick what it shows. This page is for version 0.2.3.2. Get the mod from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) or [mod.io](https://mod.io/g/timberborn/m/better-maps).
+One live map in the corner of your screen, with a toolbar to pick what it shows. This page is for version 0.3.0.1. Get the mod from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) or [mod.io](https://mod.io/g/timberborn/m/better-maps).
 
 It needs Timberborn 1.1.2.9 or newer and no other mod. It saves nothing in your settlement, so you can add or remove it at any time.
 
@@ -20,7 +20,7 @@ The button at the map's outer corner opens a toolbar with every map. Press it ag
 | Badwater | How bad the water is, and which ground is contaminated |
 | Moist soil | Where crops and trees can grow |
 
-Other mods can add more maps to the same toolbar.
+Other mods can add more maps to the same toolbar. A map can also show something other than the town, such as a river. Rest the mouse on a place there to read about it, and click it if its mod offers that. The wheel zooms on the big map.
 
 If you have [eMka's Minimap](https://steamcommunity.com/sharedfiles/filedetails/?id=3374011054), Better Maps takes it as its default map: **Town** then shows Minimap's picture, and its tooltip says so.
 
@@ -67,7 +67,7 @@ One file or one call gives your mod a button in the map toolbar. Better Maps doe
 ### Three ways to join
 
 - **A file, no code.** For a map that shows where certain buildings stand, each kind in its own color. See below. Without Better Maps the game ignores the file, apart from one line in `Player.log`.
-- **Link code.** Copy the code below into your mod. Players without Better Maps notice nothing. It covers the map itself, buttons under it and switches under the gear.
+- **Link code.** Copy the code below into your mod. Players without Better Maps notice nothing. It covers the map itself, a map that isn't the town, buttons under it and switches under the gear.
 - **Direct.** Reference `TimberbornBetterMaps.dll` (`Private="false"`) and list `LocalAI.TimberbornBetterMaps` in `RequiredMods`. This adds dots, arrows, lines, an info line and more. The DLL is in the mod's Workshop folder, `steamapps/workshop/content/1062090/3863623641`.
 
 Call from `Load()` of a game-context singleton. The map goes away by itself when the player leaves the town.
@@ -116,8 +116,9 @@ Put one file per map in your mod, for example `Blueprints/LiveMaps/LiveMap.MyMod
 //            version: () => growthVersion);                    // changes when the values do
 //    }
 //
-// Marks on the map (dots, arrows, lines) and more settings need a direct reference, see "Direct use".
+// For a map of something other than the town, see AddGround. Marks on a map of the town and more settings need a direct reference, see "Direct use".
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using UnityEngine;
@@ -138,6 +139,22 @@ namespace YourMod
         internal static void AddMap(string id, string group, string name, Sprite icon, Func<Vector2Int, float> value, Func<int> version = null,
             float refreshSeconds = 1f, Color[] colors = null, string lowText = null, string highText = null, int order = 100) =>
             Call(nameof(AddMap), id, group, name, icon, value, version, refreshSeconds, colors, lowText, highText, order);
+
+        // A map with its own ground, `width` by `height` in units of your choice, x to the right and y up. `draw` puts everything
+        // on it and is asked again when `version` changes, or every quarter of a second without one. colors and colorNames make
+        // the legend, one name per color. Better Maps 0.3 or newer; with an older one nothing happens.
+        internal static void AddGround(string id, string group, string name, Sprite icon, int width, int height, Action<BetterMapsPen> draw, Func<int> version = null, Func<string> info = null,
+            Color? ground = null, Color[] colors = null, string[] colorNames = null, int order = 100, Func<bool> available = null, Action<bool> onScreen = null)
+        {
+            if (Version < 3) return;
+            BetterMapsPen pen = null;
+            Action<object> drawn = marks =>
+            {
+                if (pen == null || !pen.Holds(marks)) pen = new BetterMapsPen(marks);
+                draw(pen);
+            };
+            Call(nameof(AddGround), id, group, name, icon, width, height, drawn, version, info, ground ?? new Color(0.05f, 0.07f, 0.06f), colors, colorNames, order, available, onScreen);
+        }
 
         // A button under the map. Add the map first.
         internal static void AddOption(string mapId, string text, string tooltip, Func<bool> isOn, Action click) =>
@@ -161,6 +178,51 @@ namespace YourMod
             try { Api.GetMethod(method, BindingFlags.Public | BindingFlags.Static).Invoke(null, arguments); }
             catch (Exception e) { Debug.LogWarning("Better Maps: " + method + " failed. " + (e.InnerException ?? e)); }
         }
+    }
+
+    // What a map with its own ground is drawn with. Places are in units of the ground, sizes in pixels unless said otherwise.
+    // From bottom to top: bands, lines, rings, arrows, spots, dots, texts. The numbers after the color are the usual sizes.
+    internal sealed class BetterMapsPen
+    {
+        private readonly object _marks;
+        private readonly Func<bool> _big;
+        private readonly Action<IEnumerable<Vector2>, Color, float> _band;
+        private readonly Action<Vector2, Vector2, Color, float> _line;
+        private readonly Action<Vector2, Color, float> _ring, _dot;
+        private readonly Action<Vector2, float, float, bool> _arrow;
+        private readonly Action<Vector2, Color, float, string, Action> _spot;
+        private readonly Action<Vector2, string, Color, float, float> _text;
+
+        internal BetterMapsPen(object marks)
+        {
+            _marks = marks;
+            _big = Get<Func<bool>>("get_Big");
+            _band = Get<Action<IEnumerable<Vector2>, Color, float>>("Band");
+            _line = Get<Action<Vector2, Vector2, Color, float>>("Line");
+            _ring = Get<Action<Vector2, Color, float>>("Ring");
+            _dot = Get<Action<Vector2, Color, float>>("Dot");
+            _arrow = Get<Action<Vector2, float, float, bool>>("Arrow");
+            _spot = Get<Action<Vector2, Color, float, string, Action>>("Spot");
+            _text = Get<Action<Vector2, string, Color, float, float>>("Text");
+        }
+
+        private T Get<T>(string name) where T : Delegate => (T)Delegate.CreateDelegate(typeof(T), _marks, _marks.GetType().GetMethod(name));
+
+        internal bool Holds(object marks) => ReferenceEquals(marks, _marks);
+
+        // True on the big map, where names have room.
+        internal bool Big => _big();
+        // A bent band, such as a river; the width is in units of the ground.
+        internal void Band(IEnumerable<Vector2> points, Color color, float width) => _band(points, color, width);
+        internal void Line(Vector2 from, Vector2 to, Color color, float width = 2f) => _line(from, to, color, width);
+        internal void Ring(Vector2 at, Color color, float size = 8f) => _ring(at, color, size);
+        internal void Dot(Vector2 at, Color color, float size = 4f) => _dot(at, color, size);
+        // Angle in radians, 0 = right, a quarter turn = up. Length from the middle to the tip, in units of the ground.
+        internal void Arrow(Vector2 at, float angle, float length, bool twoWay = false) => _arrow(at, angle, length, twoWay);
+        // A round place with its own tooltip and, if given, its own click.
+        internal void Spot(Vector2 at, Color color, float size = 12f, string tooltip = null, Action click = null) => _spot(at, color, size, tooltip, click);
+        // Words with their middle at the place, or `below` pixels under it.
+        internal void Text(Vector2 at, string text, Color color, float size = 12f, float below = 0f) => _text(at, text, color, size, below);
     }
 }
 ```
@@ -196,6 +258,40 @@ Maps.Add(new LiveMap("MyMod.Growth", "My Mod", "Growth", tile => growth[tile.x +
 | `Icon`, `Description`, `Order` | the button's picture, tooltip and place in your group | first two letters, none, 100 |
 
 `Maps.Refresh(id)` draws at once, `Maps.Show(id, big)` opens a map, `Maps.Remove(id)` takes it away. `Maps.Current` is the map on screen.
+
+### A map that isn't the town
+
+For a river, a tech tree or anything else with places on it. You choose a ground, for example 120 wide and 60 high, x to the right and y up, and draw on it with a pen. From `Maps.ApiVersion` 3.
+
+```csharp
+if (BetterMapsLink.Version >= 3)
+    BetterMapsLink.AddGround("MyMod.River", "My Mod", "River", icon, 120, 60, pen =>
+    {
+        pen.Band(course, water, 5f);
+        foreach (var place in places)
+        {
+            pen.Spot(place.At, place.Color, 12f, place.Name + "\n<b>Click</b> to open it", () => Open(place));
+            if (pen.Big) pen.Text(place.At, place.Name, Color.white, below: 14f);
+        }
+    }, version: () => riverVersion, ground: darkGreen, colors: kinds, colorNames: kindNames);
+```
+
+With a direct reference it is `Maps.Add(new LiveMap("MyMod.River", "My Mod", "River", new Vector2Int(120, 60), pen => ...))`. `Ground` is the color behind everything; `Colors` with `ColorNames` only make the legend.
+
+From bottom to top, whatever the order of your calls:
+
+| Call | What it draws |
+|---|---|
+| `Band(points, color, width)` | a bent band through the points. `width` is in units of your ground, so it grows with the zoom |
+| `Line`, `Ring`, `Arrow` | as on a town map, in pixels |
+| `Spot(at, color, size, tooltip, click)` | a round place with an edge, in pixels. The tooltip may have several lines and `<b>`; both it and the click may be left out |
+| `Dot(at, color, size)` | above the places, for what moves |
+| `Text(at, text, color, size, below)` | words with their middle at the place, or `below` pixels under it. At most 500 |
+
+- `Version` is asked 4 times a second (`MarksSeconds`) and only while your map is on screen. The pen is only called when it changed, when the map changes its size, or after `Refresh`. Without a `Version` it draws every time.
+- `pen.Big` tells the big map. Leave names out on the small one: the tooltips are there too.
+- The player can zoom in to 8 times. The town's picture, the beavers, the camera's outline and the colors under the gear are not there on such a map, and a click doesn't move the camera.
+- `Band`, `Spot` and `Text` also work in `Marks` of a town map.
 
 ### Your settings under the gear
 

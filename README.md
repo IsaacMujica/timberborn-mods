@@ -143,7 +143,7 @@ Adds maps to Better Maps that show where your beavers walk, where they are slow 
 
 #### Better Maps
 
-One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Hide maps, put them in your own order and give them your own colors. Other mods can add their own live maps to it.
+One live map in the corner of your screen: the town from above, water depth, badwater or moist soil. Make it big for a closer look, or fold it away. Hide maps, put them in your own order and give them your own colors. Other mods can add their own live maps to it, also of something other than the town, such as a river.
 
 [How to use it, and how to add your own map](better-maps.md) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) · [mod.io](https://mod.io/g/timberborn/m/better-maps)
 
