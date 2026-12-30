@@ -21,7 +21,7 @@ Each list starts with the packages for modders, then the Better mods, then the o
 
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
-| [Better Beavers](#better-beavers) | Beavers | Job hats and more variety in fur, paws and tails | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
+| [Better Beavers](#better-beavers) | Beavers | Job hats, more variety in fur, paws and tails, and small moves such as waving and cheering | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers) |
 | [Better Animations](#better-animations) | Buildings | Doors that open when a beaver comes, and gauges that show how full a tank is | [Package Animation](#package-animation) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865821641) · [mod.io](https://mod.io/g/timberborn/m/better-animations) |
 | [Better Good Piles](#better-good-piles) | Goods | Beavers take goods from dropped piles first | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865927651) · [mod.io](https://mod.io/g/timberborn/m/better-good-piles) |
 | [Better Automations](#better-automations) | Interface | A tab in Manage settlement with all your automation | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865762736) · [mod.io](https://mod.io/g/timberborn/m/better-automations) |
@@ -83,7 +83,7 @@ These are being tested. They aren't on the Steam Workshop yet, and details can s
 
 #### Package Beaver
 
-A tool pack made from [Better Beavers](#better-beavers), which needs it. Better Beavers is the mod that gives your beavers new looks.
+A tool pack made from [Better Beavers](#better-beavers), which needs it. Better Beavers is the mod that gives your beavers new looks and small moves.
 
 The panel of a beaver shows where it came from and its family, with a picture of how it really looks. For mods, it is one shared way to change beavers and bots, so several of them can work on the same beaver.
 
@@ -101,7 +101,7 @@ Lets a mod move parts of buildings, such as a lid, a shutter, a gauge or a door,
 
 #### Better Beavers
 
-Workers who had no hat get one that fits their job, and fur, paws, tails and size give beavers more variety. Each faction has its own looks. It only changes how beavers look, and every part can be switched off with Mod Settings.
+Workers who had no hat get one that fits their job, and fur, paws, tails and size give beavers more variety. Each faction has its own looks. Beavers also wave, yawn, stretch, limp when they are hurt, and clap or cheer at town events, kits hop and bots salute. It only changes how beavers look and move, and every part can be switched off with Mod Settings.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-better-beavers) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865503717) · [mod.io](https://mod.io/g/timberborn/m/better-beavers)
 
