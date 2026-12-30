@@ -38,14 +38,14 @@ Each list starts with the packages for modders, then the Better mods, then the o
 | Mod | Category | What it does | Needs | Status | Get it |
 |---|---|---|---|---|---|
 | [Speed Load](#speed-load) | Performance | Big saves load faster | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3859495381) · [mod.io](https://mod.io/g/timberborn/m/load-speed) |
-| [Attached Storage](#attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
 | [Beaver House Paint](#beaver-house-paint) | Buildings | Beavers make paint and paint their homes | [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint) |
+| [More Attached Storage](#more-attached-storage) | Buildings | Storage that serves only the building it touches | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage) |
 | [More Hooman Ruins](#more-hooman-ruins) | Buildings | Ruined human buildings for your town and your own maps | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865876168) · [mod.io](https://mod.io/g/timberborn/m/more-hooman-ruins) |
 | [More Houses & Decor](#more-houses--decor) | Buildings | Decorations for walls and windows, and new houses | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3864797175) · [mod.io](https://mod.io/g/timberborn/m/houses-and-decorations) |
 | [More Leisure & Decor](#more-leisure--decor) | Buildings | 71 decoration, plant and leisure buildings | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3860155030) · [mod.io](https://mod.io/g/timberborn/m/decor-and-leisure) |
 | [More Reinforced Dams](#more-reinforced-dams) | Buildings | Dams, levees and dirt walls up to 5 blocks high | Harmony | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams) |
 | [New Stairs](#new-stairs) | Buildings | Ten stairs that stack, and a railing | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3862696113) · [mod.io](https://mod.io/g/timberborn/m/new-stairs) |
-| [Beaver Grand Kitchen](#beaver-grand-kitchen) | Food | A late-game kitchen for each faction, where 15 cooks work on three dishes at once | [Beaver Hearth & Harvest](#beaver-hearth--harvest), [Attached Storage](#attached-storage), Harmony, Mod Settings | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889790) · [mod.io](https://mod.io/g/timberborn/m/beaver-grand-kitchen) |
+| [Beaver Grand Kitchen](#beaver-grand-kitchen) | Food | A late-game kitchen for each faction, where 15 cooks work on three dishes at once | [Beaver Hearth & Harvest](#beaver-hearth--harvest), [More Attached Storage](#more-attached-storage), Harmony, Mod Settings | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889790) · [mod.io](https://mod.io/g/timberborn/m/beaver-grand-kitchen) |
 | [Beaver Hearth & Harvest](#beaver-hearth--harvest) | Food | A kitchen and a hall for each faction, with late-game food | Nothing | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest) |
 | [Beaver Library](#beaver-library) | Learning and care | Libraries where beavers learn, and schools for kits and grown-ups | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763618) · [mod.io](https://mod.io/g/timberborn/m/beaver-library) |
 | [Beaver Last Farewell](#beaver-last-farewell) | Learning and care | Care for elders, a goodbye when a beaver dies, and a town memorial | Harmony, [Package Beaver](#package-beaver) | Public | [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3865763188) · [mod.io](https://mod.io/g/timberborn/m/last-farewell) |
@@ -189,17 +189,17 @@ On a bigger save with 2,300 beavers and more than 150 mods, loading took 384 s w
 
 ### Other mods: buildings
 
-#### Attached Storage
-
-Tanks, crates, racks and cisterns that sit beside, under or on top of a workshop and stock only that workshop. Storage can also hold what the building makes, so it keeps working when its own room is full. Safe to remove from a save.
-
-[Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage)
-
 #### Beaver House Paint
 
 Beavers make six colours of paint for each faction and paint their homes in the favourite colour of the one who has lived there longest, or in the one you pick. They also paint for fun in a studio and hang the pictures in a gallery.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-house-paint) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865901997) · [mod.io](https://mod.io/g/timberborn/m/beaver-house-paint)
+
+#### More Attached Storage
+
+Formerly Attached Storage. Tanks, crates, racks and cisterns that sit beside, under or on top of a workshop and stock only that workshop. Storage can also hold what the building makes, so it keeps working when its own room is full. A small emergency battery keeps one building running for a while when power runs short. Safe to remove from a save.
+
+[Code and full details](https://github.com/IsaacMujica/timberborn-attached-storage) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860053034) · [mod.io](https://mod.io/g/timberborn/m/attached-storage)
 
 #### More Hooman Ruins
 
