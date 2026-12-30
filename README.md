@@ -265,7 +265,7 @@ Dead beavers are brought home: Folktails lay them in a grove under birches, and 
 
 #### Beaver Commerce
 
-For the time after your Wonder. Each launch founds a town far away that trades with you by contract, and teams of scouts travel up the river, write letters and ask you what to do.
+For the time after your Wonder. Each launch founds a town far away that trades with you by contract, and teams of scouts travel up the river, write letters and ask you what to do. With [Better Maps](#better-maps) you can watch them on a live map of the river.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-beaver-commerce) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865874012) · [mod.io](https://mod.io/g/timberborn/m/beaver-commerce)
 
