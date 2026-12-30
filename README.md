@@ -271,7 +271,7 @@ For the time after your Wonder. Each launch founds a town far away that trades w
 
 #### Beaver Engineering
 
-Motors that let a few beavers do the work of many, a power plant you build piece by piece, batteries that stack, and a tower that shares out scarce power.
+Motors that let a few beavers do the work of many, a power plant you build piece by piece, parts that make its generators better, batteries that stack, and a tower that shares out scarce power.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-beaver-engineering) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865946383) · [mod.io](https://mod.io/g/timberborn/m/beaver-engineering)
 
