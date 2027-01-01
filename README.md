@@ -223,7 +223,7 @@ Formerly Decor and Leisure. Hot springs, a Ferris wheel, great trees, roofs, wal
 
 #### More Reinforced Dams
 
-Formerly Reinforced Dams. Dams, levees and dirt walls that are 2, 3 or 5 blocks high and up to 5 wide, in one piece. Build a tall wall with one click, or strengthen a dam you already have without tearing down what stands on it.
+Formerly Reinforced Dams. Dams, levees and dirt walls that are 1, 2, 3 or 5 blocks high and up to 5 wide, in one piece. Build a tall wall with one click, or strengthen a dam or dirt wall you already have without tearing down what stands on it.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-reinforced-dams) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3862721218) · [mod.io](https://mod.io/g/timberborn/m/reinforced-dams)
 
