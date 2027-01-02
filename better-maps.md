@@ -1,6 +1,6 @@
 # How to use Better Maps
 
-One live map in the corner of your screen, with a toolbar to pick what it shows. This page is for version 0.3.0.1. Get the mod from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) or [mod.io](https://mod.io/g/timberborn/m/better-maps).
+One live map in the corner of your screen, with a toolbar to pick what it shows. This page is for version 0.3.1.0. Get the mod from the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3863623641) or [mod.io](https://mod.io/g/timberborn/m/better-maps).
 
 It needs Timberborn 1.1.2.9 or newer and no other mod. It saves nothing in your settlement, so you can add or remove it at any time.
 
