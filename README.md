@@ -243,6 +243,8 @@ An add-on to Beaver Hearth & Harvest. One large kitchen for each faction, where 
 
 #### Beaver Hearth & Harvest
 
+Version 0.4.9.3 adds optional meal permissions for both factions. With Harmony 2.4.1 or newer, select a District Center to reserve foods for adults or kits. Everyone can eat by default. Starving beavers can use restricted food if no permitted meal is accessible. Travel food stays unrestricted.
+
 Cook dishes from the crops you already grow, and serve a shared meal in the Feast Hall of the Folktails or the Mess Hall of the Iron Teeth. The dishes fill a new need, for more wellbeing in a grown town. A Trail Pantry and a Tin Line pack travel food, and with Beaver Commerce scouts can take it on expeditions.
 
 [Code and full details](https://github.com/IsaacMujica/timberborn-hearth-and-harvest) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865889444) · [mod.io](https://mod.io/g/timberborn/m/beaver-hearth-and-harvest)
